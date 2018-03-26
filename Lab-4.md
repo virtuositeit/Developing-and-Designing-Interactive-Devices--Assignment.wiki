@@ -96,7 +96,7 @@ void loop() {
 **a.What resistance values do you see from your force sensor**  
 The values changes from 0-1023.  
 
-**b. What kind of relationship does the resistance have as a function of the force applied? **  
+**b. What kind of relationship does the resistance have as a function of the force applied?**  
 Based on the given FSR data sheet, there should be a logarithmic relationship instead of linear.   
 
 **c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?**  
@@ -104,7 +104,7 @@ The value that was written to the LED should change to sensorValue/4 due to the 
 
 ## Part C. Writing to the LCD
 
-**a.What voltage level do you need to power your display? **  
+**a.What voltage level do you need to power your display?**  
 5v
 
 **b. What voltage level do you need to power the display backlight?**  
